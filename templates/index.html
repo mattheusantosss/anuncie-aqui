@@ -1,0 +1,526 @@
+{% extends "base.html" %}
+
+{% block title %}Anuncie seu imóvel com pagamento garantido{% endblock %}
+
+{% block content %}
+<header class="lp-header">
+    <div class="lp-header-inner">
+        <a href="#top" class="lp-header-logo" aria-label="Auxiliadora Predial">
+            <img src="{{ url_for('static', filename='img/image.png') }}" alt="Auxiliadora Predial">
+        </a>
+    </div>
+</header>
+
+<main class="lp-root">
+    <!-- Seção 1: Hero + Formulário -->
+    <section class="lp-hero">
+        <div class="lp-hero-inner">
+            <div class="lp-hero-content">
+                <h1 class="lp-hero-title">
+                    Anuncie seu imóvel: Alugue ou Venda Rápido, sem Burocracia e com Pagamento Garantido!
+                </h1>
+                <p class="lp-hero-subtitle">
+                    Com a Auxiliadora Predial, você vende ou aluga seu apartamento ou casa de forma prática, segura e com a experiência de quem entende do mercado desde 1931.
+                </p>
+            </div>
+
+            <div class="lp-hero-form-card">
+                <h2 class="lp-form-title">Comece seu anúncio agora</h2>
+                <form id="lead-form" class="lp-form">
+                    <div class="lp-form-field">
+                        <label for="nome_completo">Nome completo</label>
+                        <input type="text" id="nome_completo" name="nome_completo" required>
+                    </div>
+
+                    <div class="lp-form-field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="lp-form-field">
+                        <label for="tipo_imovel">Tipo de Imóvel</label>
+                        <select id="tipo_imovel" name="tipo_imovel" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="apartamento">Apartamento</option>
+                            <option value="casa">Casa</option>
+                            <option value="cobertura">Cobertura</option>
+                            <option value="sala_comercial">Sala comercial</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="lp-form-field">
+                        <label for="tipo_comercializacao">Tipo de comercialização</label>
+                        <select id="tipo_comercializacao" name="tipo_comercializacao" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="aluguel">Aluguel</option>
+                            <option value="venda">Venda</option>
+                            <option value="ambos">Aluguel e venda</option>
+                        </select>
+                    </div>
+
+                    <div class="lp-form-field">
+                        <label for="finalidade">Finalidade</label>
+                        <select id="finalidade" name="finalidade" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="moradia">Moradia</option>
+                            <option value="investimento">Investimento</option>
+                            <option value="temporada">Temporada</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="lp-form-field">
+                        <label for="valor_estimado">Valor estimado</label>
+                        <input type="text" id="valor_estimado" name="valor_estimado" placeholder="R$" required>
+                    </div>
+
+                    <button type="submit" class="lp-btn-primary">
+                        Anunciar meu imóvel agora!
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Vantagens (conforme print) -->
+    <section class="lp-benefits">
+        <div class="lp-benefits-inner">
+            <header class="lp-benefits-header">
+                <h2>Seu imóvel em Destaque: Vantagens Exclusivas!</h2>
+            </header>
+
+            <div class="lp-benefits-grid">
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/pagamento-garantido.png') }}" alt="Pagamento Garantido">
+                    </div>
+                    <h3>Pagamento Garantido</h3>
+                    <p>Sua renda segura, sem atrasos ou preocupações.</p>
+                </article>
+
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/calculadora-de-valor.png') }}" alt="Calculadora de Valor">
+                    </div>
+                    <h3>Calculadora de Valor</h3>
+                    <p>Descubra o preço justo do seu imóvel em minutos.</p>
+                </article>
+
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/alta-visibilidade.png') }}" alt="Alta Visibilidade">
+                    </div>
+                    <h3>Alta Visibilidade</h3>
+                    <p>Milhares de potenciais inquilinos e compradores veem seu anúncio.</p>
+                </article>
+
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/gestao-no-app.png') }}" alt="Gestão no App">
+                    </div>
+                    <h3>Gestão no App</h3>
+                    <p>Controle tudo na palma da mão, com tecnologia e autonomia.</p>
+                </article>
+
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/fotos-profissionais-gratis.png') }}" alt="Fotos Profissionais Grátis">
+                    </div>
+                    <h3>Fotos Profissionais Grátis</h3>
+                    <p>Valorize seu imóvel com imagens que realmente vendem.</p>
+                </article>
+
+                <article class="lp-benefit-item">
+                    <div class="lp-benefit-icon-slot">
+                        <img src="{{ url_for('static', filename='img/equipe-de-especialistas.png') }}" alt="Equipe de Especialistas">
+                    </div>
+                    <h3>Equipe de Especialistas</h3>
+                    <p>Atendimento personalizado e conhecimento profundo do seu mercado.</p>
+                </article>
+            </div>
+
+            <div class="lp-benefits-cta-wrapper">
+                <button type="button" class="lp-btn-primary" id="open-whatsapp-modal">
+                    Fale com nossos especialistas
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Oferta Alugar / Vender -->
+    <section class="lp-offer">
+        <div class="lp-offer-inner">
+            <header class="lp-offer-header">
+                <h2>
+                    <span class="lp-offer-highlight">Anuncie Grátis:</span>
+                    Pague Só Depois de Alugar ou Vender!
+                </h2>
+            </header>
+
+            <div class="lp-offer-tabs" role="tablist">
+                <button type="button" class="lp-offer-tab is-active" data-offer-tab="alugar" role="tab" aria-selected="true">
+                    Alugar
+                </button>
+                <button type="button" class="lp-offer-tab" data-offer-tab="vender" role="tab" aria-selected="false">
+                    Vender
+                </button>
+            </div>
+
+            <div class="lp-offer-panels">
+                <article class="lp-offer-panel is-active" data-offer-panel="alugar">
+                    <h3>Alugue seu Imóvel com Rentabilidade</h3>
+                    <p>Transforme seu imóvel em fonte de renda segura. Com a Auxiliadora Predial, você tem:</p>
+                    <ul>
+                        <li><strong>Taxa de Administração Competitiva:</strong> Transparência total sobre o valor.</li>
+                        <li><strong>Análise de Crédito Rigorosa:</strong> Seleção de inquilinos confiáveis.</li>
+                        <li><strong>Garantia de Recebimento:</strong> Seu aluguel em dia, todo mês — conforme Garantia Locatícia.</li>
+                        <li><strong>Suporte Jurídico Completo:</strong> Contratos claros e seguros.</li>
+                    </ul>
+                </article>
+
+                <article class="lp-offer-panel" data-offer-panel="vender">
+                    <h3>Venda seu Imóvel com Segurança</h3>
+                    <p>Conte com a experiência da Auxiliadora Predial para conduzir todo o processo de venda:</p>
+                    <ul>
+                        <li><strong>Avaliação de Mercado:</strong> Precificação estratégica para acelerar a venda.</li>
+                        <li><strong>Divulgação Direcionada:</strong> Presença forte nos principais canais digitais.</li>
+                        <li><strong>Intermediação Completa:</strong> Negociação, propostas e documentação conduzidas por especialistas.</li>
+                        <li><strong>Assessoria Jurídica:</strong> Segurança em cada etapa até a assinatura da escritura.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: FAQ em acordeão -->
+    <section class="lp-faq" id="faq">
+        <header class="lp-faq-header">
+            <h2>Perguntas frequentes sobre anunciar seu imóvel</h2>
+            <p>Entenda como funciona o processo de anunciar, alugar ou vender com a Auxiliadora Predial.</p>
+        </header>
+
+        <div class="lp-faq-list">
+            <!-- 1 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">1. Quanto tempo leva para alugar ou vender meu imóvel com a Auxiliadora Predial?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p><strong>Prazo médio:</strong></p>
+                    <ul>
+                        <li>Em bairros com alta procura, um imóvel bem precificado pode ser alugado em menos de 30 dias.</li>
+                        <li>A precificação é um fator determinante — imóveis fora do valor de mercado podem levar até 3x mais tempo para alugar ou vender.</li>
+                    </ul>
+                    <p><strong>Agilidade:</strong></p>
+                    <ul>
+                        <li>A Auxiliadora utiliza garantias locatícias que dispensam fiador tradicional, reduzindo o tempo de análise cadastral para poucas horas ou dias.</li>
+                    </ul>
+                    <p><strong>O prazo pode variar conforme:</strong></p>
+                    <ul>
+                        <li>Localização</li>
+                        <li>Valor</li>
+                        <li>Estado de conservação</li>
+                        <li>Demanda do mercado</li>
+                    </ul>
+                    <p><strong>Contamos com:</strong></p>
+                    <ul>
+                        <li>Ampla carteira de clientes ativos</li>
+                        <li>Forte presença digital</li>
+                        <li>Estratégias comerciais direcionadas</li>
+                    </ul>
+                    <p>Tudo isso contribui para maior agilidade na locação ou venda.</p>
+                </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">2. Qual é o passo a passo para anunciar meu imóvel?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p><strong>De forma simples e prática:</strong></p>
+                    <ul>
+                        <li>Acesse: <a href="https://mkt.auxiliadorapredial.com.br/anuncie-seu-imovel" target="_blank" rel="noopener">https://mkt.auxiliadorapredial.com.br/anuncie-seu-imovel</a></li>
+                        <li>Preencha o máximo de informações possível.</li>
+                        <li>Em poucos minutos, um agenciador entrará em contato para atendimento personalizado.</li>
+                    </ul>
+                    <p>Também oferecemos atendimento presencial em nossas agências.</p>
+                </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">3. Preciso ir até uma agência para anunciar meu imóvel?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p>Não é necessário.</p>
+                    <p>Um de nossos agenciadores/corretores pode auxiliar você digitalmente via:</p>
+                    <ul>
+                        <li>WhatsApp</li>
+                        <li>E-mail</li>
+                        <li>Ligação</li>
+                        <li>Videochamada</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">4. Quanto custa para anunciar meu imóvel?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p>Não há custo para anunciar.</p>
+                    <p>As taxas são cobradas somente após a concretização da locação e/ou venda.</p>
+                </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">5. Qual é a taxa de administração para aluguel?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <ul>
+                        <li>10% ou 11% sobre o valor do aluguel.</li>
+                        <li>Taxa mínima de R$ 120,00.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">6. Quais garantias tenho ao anunciar meu imóvel para alugar?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <ul>
+                        <li>Garantimos o pagamento do aluguel, mesmo em caso de atraso do inquilino*.</li>
+                        <li>Realizamos análise de crédito rigorosa durante o processo, reduzindo riscos ao proprietário.</li>
+                    </ul>
+                    <p><em>*Modalidade Aluga Rápido.</em></p>
+                </div>
+            </article>
+
+            <!-- 7 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">7. Como os inquilinos são selecionados?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p>Realizamos:</p>
+                    <ul>
+                        <li>Análise minuciosa de perfil.</li>
+                        <li>Avaliação de crédito.</li>
+                        <li>Critérios próprios.</li>
+                        <li>Critérios das seguradoras parceiras.</li>
+                    </ul>
+                    <p>Tudo para garantir a segurança do seu patrimônio.</p>
+                </div>
+            </article>
+
+            <!-- 8 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">8. Quem é responsável por danos ao imóvel durante a locação?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p><strong>O inquilino é responsável por:</strong></p>
+                    <ul>
+                        <li>Conservação do imóvel.</li>
+                        <li>Danos causados por mau uso.</li>
+                        <li>Falta de manutenção cotidiana.</li>
+                    </ul>
+                    <p>Conforme previsto na Lei do Inquilinato.</p>
+                    <p><strong>O proprietário é responsável por:</strong></p>
+                    <ul>
+                        <li>Problemas estruturais.</li>
+                        <li>Vícios construtivos.</li>
+                        <li>Desgastes naturais do tempo.</li>
+                    </ul>
+                    <p>Realizamos vistoria detalhada na entrada e na saída do imóvel, garantindo transparência e correta apuração de responsabilidades.</p>
+                </div>
+            </article>
+
+            <!-- 9 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">9. Por que escolher a Auxiliadora Predial e não um site de classificados?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p>Ao anunciar conosco, você conta com:</p>
+                    <ul>
+                        <li>Equipe especializada.</li>
+                        <li>Assessoria jurídica.</li>
+                        <li>Análise de crédito.</li>
+                        <li>Gestão de contratos.</li>
+                        <li>Controle financeiro.</li>
+                        <li>Administração contínua.</li>
+                        <li>Atendimento humano.</li>
+                    </ul>
+                    <p>Diferente de sites de classificados, oferecemos segurança, intermediação profissional e acompanhamento completo da locação e/ou venda.</p>
+                </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="lp-faq-item">
+                <button type="button" class="lp-faq-toggle">
+                    <span class="lp-faq-question">10. Vocês administram o imóvel após a locação?</span>
+                    <span class="lp-faq-icon">›</span>
+                </button>
+                <div class="lp-faq-answer">
+                    <p>Sim.</p>
+                    <p>Realizamos a administração completa pós-locação, incluindo:</p>
+                    <ul>
+                        <li>Cobrança de aluguel.</li>
+                        <li>Repasse ao proprietário.</li>
+                        <li>Controle de reajustes.</li>
+                        <li>Gestão de pagamento de condomínio.</li>
+                        <li>Atendimento ao inquilino.</li>
+                        <li>Atendimento ao proprietário.</li>
+                        <li>Gestor de contas dedicado ao imóvel.</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer: LGPD, contato e créditos -->
+    <footer class="lp-footer">
+        <div class="lp-footer-inner">
+            <div class="lp-footer-lgpd">
+                <h3 class="lp-footer-lgpd-title">Privacidade e proteção de dados</h3>
+                <p>Seus dados são utilizados apenas para contato sobre seu imóvel, seguindo as diretrizes da LGPD.</p>
+            </div>
+            <div class="lp-footer-contact">
+                <h3 class="lp-footer-contact-title">Informações de Contato</h3>
+                <p class="lp-footer-contact-text">R. Sete de Setembro, 1116 - Centro Histórico, Porto Alegre - RS, 90010-191</p>
+            </div>
+            <div class="lp-footer-credits">
+                <span class="lp-footer-credits-label">Desenvolvido por:</span>
+                <img src="{{ url_for('static', filename='img/logo-kaizen-2.webp') }}" alt="Kaizen" class="lp-footer-logo">
+            </div>
+        </div>
+    </footer>
+</main>
+
+<!-- Modal WhatsApp -->
+<div class="lp-modal-backdrop" id="whatsapp-modal" aria-hidden="true">
+    <div class="lp-modal" role="dialog" aria-labelledby="whatsapp-modal-title">
+        <button type="button" class="lp-modal-close" id="close-whatsapp-modal" aria-label="Fechar">&times;</button>
+
+        <h2 id="whatsapp-modal-title">Fale com nossos especialistas</h2>
+        <p class="lp-modal-subtitle">
+            Escolha a opção que melhor se encaixa no seu imóvel para falar direto pelo WhatsApp.
+        </p>
+
+        <div class="lp-modal-options" id="whatsapp-options">
+            <button type="button" class="lp-option-chip" data-whats-key="aluguéis_sc">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Aluguéis SC
+            </button>
+            <button type="button" class="lp-option-chip" data-whats-key="aluguéis_rs">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Aluguéis RS
+            </button>
+            <button type="button" class="lp-option-chip" data-whats-key="aluguéis_sp">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Aluguéis SP
+            </button>
+            <button type="button" class="lp-option-chip" data-whats-key="vendas_sc">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Vendas SC
+            </button>
+            <button type="button" class="lp-option-chip" data-whats-key="vendas_rs">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Vendas RS
+            </button>
+            <button type="button" class="lp-option-chip" data-whats-key="vendas_sp">
+                <span class="lp-whatsapp-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                Vendas SP
+            </button>
+        </div>
+
+        {# Formulário deve aparecer somente depois de escolher uma opção #}
+        <form id="whatsapp-form" class="lp-form lp-modal-form is-hidden">
+            <input type="hidden" id="whats_segment" name="whats_segment">
+
+            <div class="lp-form-field">
+                <label for="whats_nome">Nome completo</label>
+                <input type="text" id="whats_nome" name="whats_nome" required>
+            </div>
+
+            <div class="lp-form-field">
+                <label for="whats_email">E-mail</label>
+                <input type="email" id="whats_email" name="whats_email" required>
+            </div>
+
+            <div class="lp-form-field">
+                <label for="whats_tipo_imovel">Tipo de Imóvel</label>
+                <select id="whats_tipo_imovel" name="whats_tipo_imovel" required>
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="apartamento">Apartamento</option>
+                    <option value="casa">Casa</option>
+                    <option value="cobertura">Cobertura</option>
+                    <option value="sala_comercial">Sala comercial</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="lp-form-field">
+                <label for="whats_tipo_comercializacao">Tipo de comercialização</label>
+                <select id="whats_tipo_comercializacao" name="whats_tipo_comercializacao" required>
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="aluguel">Aluguel</option>
+                    <option value="venda">Venda</option>
+                    <option value="ambos">Aluguel e venda</option>
+                </select>
+            </div>
+
+            <div class="lp-form-field">
+                <label for="whats_finalidade">Finalidade</label>
+                <select id="whats_finalidade" name="whats_finalidade" required>
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="moradia">Moradia</option>
+                    <option value="investimento">Investimento</option>
+                    <option value="temporada">Temporada</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="lp-form-field">
+                <label for="whats_valor_estimado">Valor estimado</label>
+                <input type="text" id="whats_valor_estimado" name="whats_valor_estimado" placeholder="R$" required>
+            </div>
+
+            <button type="submit" class="lp-btn-primary">
+                Continuar no WhatsApp
+            </button>
+        </form>
+    </div>
+</div>
+
+{% endblock %}
